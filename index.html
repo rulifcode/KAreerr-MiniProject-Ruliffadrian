@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rulif Fadria Nirwansyah | Frontend Developer & Software QA Portfolio</title>
+  <meta name="description"
+    content="Portfolio Rulif Fadria Nirwansyah, Junior Frontend Developer dan Software QA dengan pengalaman project React, Next.js, WordPress QA, Cypress, Playwright, Postman, dan GitHub Pages.">
+  <meta name="keywords"
+    content="Rulif Fadria Nirwansyah, Rulif, frontend developer, software QA, portfolio developer, React, Next.js, Cypress, Playwright, Postman, Bandung">
+  <meta name="author" content="Rulif Fadria Nirwansyah">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#070707">
+  <link rel="canonical" href="https://rulifcode.github.io/KAreerr-MiniProject-Ruliffadrian/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Rulif Fadria Nirwansyah | Frontend Developer & Software QA Portfolio">
+  <meta property="og:description"
+    content="Portfolio Rulif Fadria Nirwansyah berisi project frontend, QA, internship, dan dokumentasi proses kerja.">
+  <meta property="og:url" content="https://rulifcode.github.io/KAreerr-MiniProject-Ruliffadrian/">
+  <meta property="og:site_name" content="Rulif Portfolio">
+  <meta property="og:image" content="https://rulifcode.github.io/KAreerr-MiniProject-Ruliffadrian/assets/desktop-view.png">
+  <meta property="og:image:alt" content="Preview portfolio Rulif Fadria Nirwansyah">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rulif Fadria Nirwansyah | Frontend Developer & Software QA Portfolio">
+  <meta name="twitter:description"
+    content="Portfolio frontend developer dan software QA dengan project React, Next.js, WordPress QA, Cypress, Playwright, dan Postman.">
+  <meta name="twitter:image" content="https://rulifcode.github.io/KAreerr-MiniProject-Ruliffadrian/assets/desktop-view.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Rulif Fadria Nirwansyah",
+      "jobTitle": "Junior Frontend Developer and Software QA",
+      "url": "https://rulifcode.github.io/KAreerr-MiniProject-Ruliffadrian/",
+      "sameAs": [
+        "https://github.com/rulifcode",
+        "https://linkedin.com/in/ruliffadrian",
+        "https://www.instagram.com/ruliffadrian"
+      ],
+      "knowsAbout": [
+        "Frontend Development",
+        "Software Quality Assurance",
+        "React",
+        "Next.js",
+        "Cypress",
+        "Playwright",
+        "Postman",
+        "WordPress QA"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bandung",
+        "addressCountry": "ID"
+      }
+    }
+  </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Rulif - Home">
+        <img src="assets/img_Rulif_logo.png" alt="Rulif Logo">
+      </a>
+
+      <!-- ✅ FIX: nav-toggle harus SETELAH brand tapi SEBELUM nav-links, dan z-index lebih tinggi dari drawer -->
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg class="icon-menu" width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <line x1="3" y1="8" x2="19" y2="8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="3" y1="14" x2="11" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <line x1="5" y1="5" x2="17" y2="17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <line x1="17" y1="5" x2="5" y2="17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="nav-links">
+        <a href="#project">Project</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+
+    <!-- ── HERO ── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="micro-label">Junior Frontend Developer</p>
+        <h1 id="hero-title"><span>Rulif</span> Fadria Nirwansyah</h1>
+        <div class="hero-actions">
+          <a href="#project">View Project</a>
+          <a href="https://rulifweb.vercel.app/" target="_blank" rel="noreferrer">View Web Rulif</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#project" aria-label="Scroll ke project">&darr;</a>
+    </section>
+
+    <div class="feature-wave-wrap" aria-hidden="true">
+      <img src="assets/wave-btm.png" alt="">
+    </div>
+
+    <!-- ── PROJECT ── -->
+    <section id="project" class="project-section" aria-labelledby="project-title">
+      <div class="project-header">
+        <p class="micro-label dark">Projects</p>
+        <h2 id="project-title">Things I've built.</h2>
+        <p class="project-sub">Kumpulan project dari personal, bootcamp, internship — beserta penjelasan dari awal
+          sampai akhir.</p>
+      </div>
+
+      <div class="project-tabs" role="tablist" aria-label="Filter project">
+        <div class="project-tab-row">
+          <button class="proj-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="proj-tab" data-filter="personal" role="tab" aria-selected="false">Personal</button>
+        </div>
+        <div class="project-tab-row">
+          <button class="proj-tab" data-filter="bootcamp" role="tab" aria-selected="false">Bootcamp Lumoshive Academy FE
+            Batch 3</button>
+          <button class="proj-tab" data-filter="gaotek" role="tab" aria-selected="false">Web Developer at Gaotek.inc -
+            Internship</button>
+          <button class="proj-tab" data-filter="qa" role="tab" aria-selected="false">Software QA at Vodjo Teknologi
+            Indonesia - Internship</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+
+        <article class="proj-card" data-cat="personal">
+          <div class="proj-card-top"><span class="proj-badge badge-personal">Personal</span></div>
+          <h3>Rulif Taskify Movie</h3>
+          <p>Aplikasi pencarian film berbasis Next.js dengan TMDB API, SSG, streaming via Vidsrc, dan animasi Framer
+            Motion.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>Next.js</li>
+            <li>Node.js</li>
+            <li>Firebase</li>
+            <li>Tailwind</li>
+            <li>Framer Motion</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://github.com/rulifcode/ruliftaskify-movie" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://ruliftaskify-movie.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="personal">
+          <div class="proj-card-top"><span class="proj-badge badge-personal">Personal</span></div>
+          <h3>Perpustakaan Online</h3>
+          <p>Sistem manajemen perpustakaan digital berbasis Native PHP & MySQLi dengan fitur peminjaman, manajemen
+            anggota, dan laporan.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>PHP</li>
+            <li>MySQLi</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://github.com/rulifcode/Perpustakaan_Online-Native_PHP_Mysqli" target="_blank"
+              rel="noreferrer">GitHub</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="personal">
+          <div class="proj-card-top"><span class="proj-badge badge-personal">Personal</span></div>
+          <h3>React E-Commerce Firebase</h3>
+          <p>Platform e-commerce modern dengan autentikasi Firebase, manajemen produk real-time, dan UI yang responsif.
+          </p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>React</li>
+            <li>Firebase</li>
+            <li>CSS</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://github.com/rulifcode/react-ecommerce-firebase" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="bootcamp">
+          <div class="proj-card-top"><span class="proj-badge badge-bootcamp">Bootcamp</span></div>
+          <h3>E-Commerce App (Tim Ubuntu)</h3>
+          <p>Final project bootcamp Lumoshive batch III — fullstack e-commerce dengan autentikasi, keranjang belanja,
+            dan checkout.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>React</li>
+            <li>JavaScript</li>
+            <li>Tailwind CSS</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://github.com/lumoshive-final-project-batch-III/Frontend-project-app-ecommerce-frontend-tim-Ubuntu"
+              target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://frontend-project-app-ecommerce-fron.vercel.app/" target="_blank" rel="noreferrer">Live
+              Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="bootcamp">
+          <div class="proj-card-top"><span class="proj-badge badge-bootcamp">Bootcamp</span></div>
+          <h3>Furniture Landing Page</h3>
+          <p>Landing page modern untuk brand furniture dengan animasi smooth dan layout fully responsive.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>React</li>
+            <li>JavaScript</li>
+            <li>Tailwind CSS</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://github.com/rulifcode/furniture-react-landing-page" target="_blank"
+              rel="noreferrer">GitHub</a>
+            <a href="https://furniture-react-landing-page-rulif.vercel.app/" target="_blank" rel="noreferrer">Live
+              Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="bootcamp">
+          <div class="proj-card-top"><span class="proj-badge badge-bootcamp">Bootcamp</span></div>
+          <h3>Food Recipe App</h3>
+          <p>Aplikasi resep makanan terintegrasi API eksternal dengan fitur pencarian dan filter kategori.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>React</li>
+            <li>CSS</li>
+            <li>REST API</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://github.com/rulifcode/mp-food-recipe-api" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://mp-food-recipe-api.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="gaotek">
+          <div class="proj-card-top"><span class="proj-badge badge-gaotek">Gaotek</span></div>
+          <h3>Gaotek Inc — Web WordPress</h3>
+          <p>Pengembangan dan pemeliharaan website Gaotek Indonesia: update tema, SEO, WooCommerce, dan slicing UI dari
+            Figma.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>WordPress</li>
+            <li>WooCommerce</li>
+            <li>PHP</li>
+            <li>SEO</li>
+            <li>Figma</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://id.gaotek.com/" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="qa">
+          <div class="proj-card-top"><span class="proj-badge badge-qa">Vodjo Teknologi Indonesia</span></div>
+          <h3>Ngafal Ngefeel</h3>
+          <p>QA untuk aplikasi belajar mobile iOS & Android — pengujian fungsional, API, dan otomasi dengan Cypress,
+            Playwright & Postman.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>Cypress</li>
+            <li>Playwright</li>
+            <li>Postman</li>
+            <li>Agile</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://play.google.com/store/apps/details?id=com.nn.ngafalngefeel" target="_blank"
+              rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="qa">
+          <div class="proj-card-top"><span class="proj-badge badge-qa">Vodjo Teknologi Indonesia</span></div>
+          <h3>Gana Konsultan Indonesia</h3>
+          <p>QA untuk website korporat WordPress — pengujian fungsional, test case, bug report, dan sprint Agile.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>WordPress</li>
+            <li>Postman</li>
+            <li>Agile</li>
+            <li>Manual Testing</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://ganakonsultan.com/" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="qa">
+          <div class="proj-card-top"><span class="proj-badge badge-qa">Vodjo Teknologi Indonesia</span></div>
+          <h3>PT. Polytama Propindo</h3>
+          <p>QA untuk enterprise CMS petrokimia — test case, pengujian fungsional, dan pelaporan temuan.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>CMS</li>
+            <li>Postman</li>
+            <li>Manual Testing</li>
+            <li>Agile</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://crm.masplene.com/dashboard" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="qa">
+          <div class="proj-card-top"><span class="proj-badge badge-qa">Vodjo Teknologi Indonesia</span></div>
+          <h3>TMS Daihatsu</h3>
+          <p>QA untuk website WordPress — pengujian fungsional, laporan bug detail, dan kolaborasi dengan tim dev.</p>
+          <ul class="proj-tags" aria-label="Tech stack">
+            <li>WordPress</li>
+            <li>Manual Testing</li>
+            <li>Bug Report</li>
+            <li>Agile</li>
+          </ul>
+          <div class="proj-links">
+            <a href="https://www.tmsdaihatsu.co.id/" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section id="about" class="dark-section" aria-labelledby="about-title">
+      <div class="portrait-block">
+        <img src="assets/photoprofile.jpeg" alt="Portrait hitam putih untuk section about">
+      </div>
+      <div class="statement-grid">
+        <article>
+          <p class="micro-label">Bio</p>
+          <h2 id="about-title">Building interfaces that work well and feel right.</h2>
+          <p>
+            Saya Rulif Fadria Nirwansyah, Junior Front-End Developer berusia 21 tahun berbasis di Bandung.
+            Fokus utama saya adalah membangun antarmuka web yang modern, responsif, dan berorientasi pada
+            pengalaman pengguna — dengan tujuan jangka panjang berkembang menjadi Full Stack Developer.
+          </p>
+        </article>
+        <article>
+          <p class="micro-label">My Approach</p>
+          <p>
+            Selain front-end, saya memiliki pemahaman di bidang Software Quality Assurance yang membantu
+            saya lebih teliti dalam memastikan kualitas dan keandalan sebuah aplikasi. Bagi saya, kode yang
+            baik bukan hanya soal fungsi — tetapi juga soal pengalaman yang dirasakan pengguna.
+          </p>
+          <ul class="skill-list" aria-label="Skill utama">
+            <li>Semantic HTML5</li>
+            <li>Mobile-first CSS</li>
+            <li>Responsive Layout</li>
+            <li>GitHub Pages</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── PROCESS ── -->
+    <section id="process" class="process-section" aria-labelledby="process-title">
+      <div class="section-kicker">
+        <p class="micro-label dark">Process</p>
+        <h2 id="process-title">Plan, build, review, explain.</h2>
+      </div>
+      <ol class="process-list">
+        <li>
+          <span>01</span>
+          <div>
+            <h3>Brainstorm</h3>
+            <p>Menentukan konsep editorial monochrome, konten utama, dan audiens portfolio.</p>
+          </div>
+        </li>
+        <li>
+          <span>02</span>
+          <div>
+            <h3>RTCC-O</h3>
+            <p>Mengunci role, task, context, constraints, dan output sebelum masuk ke kode.</p>
+          </div>
+        </li>
+        <li>
+          <span>03</span>
+          <div>
+            <h3>Execution</h3>
+            <p>Membuat HTML semantik, CSS responsive, serta screenshot desktop dan mobile.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <div class="process-wave-wrap" aria-hidden="true">
+      <img src="assets/wave-top.png" alt="">
+    </div>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <p class="micro-label">Contact</p>
+      <h2 id="contact-title">Let's build something together.</h2>
+      <div class="contact-links">
+        <a href="https://instagram.com/ruliffadrian" target="_blank" rel="noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          ruliffadrian
+        </a>
+        <a href="https://linkedin.com/in/ruliffadrian" target="_blank" rel="noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+          ruliffadrian
+        </a>
+        <a href="https://github.com/rulifcode" target="_blank" rel="noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+          rulifcode
+        </a>
+        <a href="https://rulifweb.vercel.app/" target="_blank" rel="noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          rulifweb.vercel.app
+        </a>
+      </div>
+      <p style="margin-top: 2rem; font-size: 0.78rem; font-weight: 700; color: var(--soft); letter-spacing: 0.01em;">
+        Terima kasih kepada <strong style="color: var(--white);">Kareer Elevation Vol. 2</strong> atas kesempatan dan
+        inspirasinya.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rulif Fadria Nirwansyah X Kareer Elevation Vol. 2</p>
+  </footer>
+
+  <script>
+    // ── Filter tabs project ──
+    const tabs = document.querySelectorAll('.proj-tab');
+    const cards = document.querySelectorAll('.proj-card');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+
+        const filter = tab.dataset.filter;
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.cat === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // ── Navbar: transparent → solid on scroll ──
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // ── Hamburger menu ──
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = toggle.classList.toggle('open');
+      navLinks.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen);
+      document.documentElement.classList.toggle('menu-open', isOpen);
+      document.body.classList.toggle('menu-open', isOpen);
+    });
+
+    // Tutup menu saat link diklik
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        toggle.classList.remove('open');
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', false);
+        document.documentElement.classList.remove('menu-open');
+        document.body.classList.remove('menu-open');
+      });
+    });
+  </script>
+
+</body>
+
+</html>
