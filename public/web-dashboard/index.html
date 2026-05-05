@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HAMIM - Web Admin Dashboard</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="overlay" id="overlay" onclick="closeSidebar()"></div>
+
+    <!-- ══ SIDEBAR ══ -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">
+            <div class="logo-img-placeholder">
+                <img src="./logo_hamim.png" alt="Logo HAMIM" />
+            </div>
+
+            <div class="sidebar-logo-text">
+                <strong>HAMIM</strong>
+                <span class="sub1">Hafalan Al-Quran<br>Metode Irama Maqdis</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Navigasi Utama">
+
+            <a class="nav-item active" href="#" aria-current="page">
+                <i class="fas fa-th-large"></i> Dashboard
+            </a>
+            <a class="nav-item" href="#">
+                <i class="fas fa-chart-line"></i> Statistik
+            </a>
+            <a class="nav-item" href="#">
+                <i class="fas fa-star"></i> Setoran
+            </a>
+
+            <!-- Group: Apps And Content -->
+            <div class="nav-group-header" id="grp1" onclick="toggleGroup('grp1')" role="button" aria-expanded="true">
+                <span>Apps And Content</span>
+                <i class="fas fa-chevron-down chevron"></i>
+            </div>
+            <div class="nav-children" id="children-grp1">
+                <a class="nav-item" href="#"><i class="fas fa-exchange-alt"></i> Transaksi</a>
+                <a class="nav-item" href="#"><i class="fas fa-newspaper"></i> Banner &amp; Berita</a>
+                <a class="nav-item" href="#"><i class="fas fa-book-open"></i> Surat Al-Quran</a>
+                <a class="nav-item" href="#"><i class="fas fa-layer-group"></i> Juz</a>
+                <a class="nav-item" href="#"><i class="fas fa-graduation-cap"></i> E-Course</a>
+                <a class="nav-item" href="#"><i class="fas fa-users"></i> User</a>
+                <a class="nav-item" href="#"><i class="fas fa-key"></i> Kode Aktivasi</a>
+                <a class="nav-item" href="#"><i class="fas fa-tools"></i> Troubleshoot</a>
+                <a class="nav-item" href="#"><i class="fas fa-mobile-alt"></i> Version App</a>
+                <a class="nav-item" href="#"><i class="fas fa-user-cog"></i> Kelola Akun</a>
+                <a class="nav-item" href="#"><i class="fas fa-link"></i> Linked</a>
+                <a class="nav-item" href="#"><i class="fas fa-crown"></i> Royalty</a>
+                <a class="nav-item" href="#"><i class="fas fa-trophy"></i> Challenge</a>
+            </div>
+
+            <!-- Group: Menu -->
+            <div class="nav-group-header" id="grp2" onclick="toggleGroup('grp2')" role="button" aria-expanded="true">
+                <span>Menu</span>
+                <i class="fas fa-chevron-down chevron"></i>
+            </div>
+            <div class="nav-children" id="children-grp2">
+                <a class="nav-item" href="#"><i class="fas fa-calendar-alt"></i> Event</a>
+            </div>
+
+        </nav>
+    </aside>
+
+    <!-- ══ MAIN ══ -->
+    <div class="main">
+
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="hamburger" id="hamburgerBtn" onclick="toggleSidebar()" aria-label="Toggle Sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <span class="topbar-title">Dashboard</span>
+            </div>
+            <div class="admin-info" role="button" tabindex="0" aria-label="Admin 02 Hamim">
+                <span>Admin 02 Hamim</span>
+                <div class="admin-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <main class="content">
+            <h1 class="page-heading">Dashboard</h1>
+
+            <!-- ── Stat Cards ── -->
+            <section class="stat-cards" aria-label="Ringkasan Statistik">
+
+                <article class="stat-card stat-card-orange">
+                    <div class="stat-info">
+                        <label>Total User</label>
+                        <div class="value">50.050</div>
+                        <div class="sub">Keseluruhan</div>
+                    </div>
+                    <div class="stat-icon"><i class="fas fa-user-circle"></i></div>
+                </article>
+
+                <article class="stat-card stat-card-green">
+                    <div class="stat-info">
+                        <label>Kode Aktivasi</label>
+                        <div class="value">63.123</div>
+                        <div class="sub">Tersedia</div>
+                    </div>
+                    <div class="stat-icon"><i class="fas fa-ticket-alt"></i></div>
+                </article>
+
+                <article class="stat-card stat-card-blue">
+                    <div class="stat-info">
+                        <label>Total Pendapatan / Tahun</label>
+                        <div class="value">Rp.17.144.000</div>
+                        <div class="sub">Tahun 2025</div>
+                    </div>
+                    <div class="stat-icon"><i class="fas fa-university"></i></div>
+                </article>
+
+            </section>
+
+            <!-- ── Chart + Side Cards ── -->
+            <section class="bottom-section" aria-label="Statistik Tahunan dan Aktivitas">
+
+                <article class="chart-card">
+                    <div class="chart-header">
+                        <h2>Statistik User Hamim Dalam Satu Tahun</h2>
+                        <span class="year-badge">2024</span>
+                    </div>
+                    <div class="chart-legend">
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:#06b6d4"></span> Total User
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:#f97316"></span> User Aktif
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot" style="background:#a78bfa"></span> User Baru
+                        </div>
+                    </div>
+                    <canvas id="statsChart" role="img" aria-label="Grafik statistik user per bulan tahun 2024"></canvas>
+                </article>
+
+                <div class="side-cards">
+                    <article class="side-card">
+                        <h3>User Hamim Dalam 7 Hari Terakhir</h3>
+                        <div class="big-number">127</div>
+                        <div class="badge"><span class="dot"></span> User Baru</div>
+                    </article>
+
+                    <article class="side-card">
+                        <h3>User Hamim Sedang Aktif</h3>
+                        <div class="big-number">12</div>
+                        <div class="badge"><span class="dot orange"></span> User Aktif</div>
+                    </article>
+                </div>
+
+            </section>
+        </main>
+
+    </div><!-- /.main -->
+
+    <script>
+        /* ═══════════════════════
+           CHART
+        ═══════════════════════ */
+        const ctx = document.getElementById('statsChart').getContext('2d');
+        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [
+                    {
+                        label: 'Total User',
+                        data: [110, 130, 280, 160, 140, 120, 90, 200, 190, 170, 150, 140],
+                        borderColor: '#06B6D4', borderWidth: 2.5,
+                        backgroundColor: 'rgba(6,182,212,0.12)',
+                        fill: true, tension: 0.4,
+                        pointBackgroundColor: '#06B6D4',
+                        pointRadius: 4, pointHoverRadius: 6,
+                    },
+                    {
+                        label: 'User Aktif',
+                        data: [90, 110, 190, 130, 110, 100, 75, 105, 110, 100, 100, 105],
+                        borderColor: '#F97316', borderWidth: 2.5,
+                        backgroundColor: 'rgba(249,115,22,0.09)',
+                        fill: true, tension: 0.4,
+                        pointBackgroundColor: '#F97316',
+                        pointRadius: 4, pointHoverRadius: 6,
+                    },
+                    {
+                        label: 'User Baru',
+                        data: [50, 55, 90, 70, 60, 50, 40, 55, 60, 55, 52, 50],
+                        borderColor: '#A78BFA', borderWidth: 2.5,
+                        backgroundColor: 'rgba(167,139,250,0.09)',
+                        fill: true, tension: 0.4,
+                        pointBackgroundColor: '#A78BFA',
+                        pointRadius: 4, pointHoverRadius: 6,
+                    },
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: true,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        mode: 'index', intersect: false,
+                        backgroundColor: '#0f172a',
+                        titleFont: { family: 'Plus Jakarta Sans', size: 12, weight: '700' },
+                        bodyFont: { family: 'Plus Jakarta Sans', size: 11 },
+                        padding: 10, cornerRadius: 8,
+                        borderColor: 'rgba(255,255,255,0.1)', borderWidth: 1,
+                    }
+                },
+                scales: {
+                    x: {
+                        grid: { display: false },
+                        ticks: { font: { size: 10, family: 'Plus Jakarta Sans' }, color: '#94a3b8' }
+                    },
+                    y: {
+                        grid: { color: '#f1f5f9', lineWidth: 1 },
+                        ticks: { font: { size: 10, family: 'Plus Jakarta Sans' }, color: '#94a3b8' },
+                        max: 300, min: 0,
+                    }
+                },
+                interaction: { mode: 'index', intersect: false },
+            }
+        });
+
+        /* ═══════════════════════
+           SIDEBAR TOGGLE (mobile)
+        ═══════════════════════ */
+        let sidebarOpen = false;
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+        const hamburger = document.getElementById('hamburgerBtn');
+
+        function isMobile() { return window.innerWidth <= 640; }
+
+        function toggleSidebar() {
+            if (!isMobile()) return;
+            sidebarOpen ? closeSidebar() : openSidebar();
+        }
+        function openSidebar() {
+            sidebarOpen = true;
+            sidebar.classList.add('open');
+            overlay.classList.add('show');
+        }
+        function closeSidebar() {
+            sidebarOpen = false;
+            sidebar.classList.remove('open');
+            overlay.classList.remove('show');
+        }
+        function checkHamburger() {
+            hamburger.style.display = isMobile() ? 'flex' : 'none';
+            if (!isMobile()) closeSidebar();
+        }
+        checkHamburger();
+        window.addEventListener('resize', checkHamburger);
+
+        /* ═══════════════════════
+           NAV GROUP DROPDOWN
+        ═══════════════════════ */
+        function toggleGroup(id) {
+            const header = document.getElementById(id);
+            const children = document.getElementById('children-' + id);
+            const isOpen = !children.classList.contains('collapsed');
+
+            children.classList.toggle('collapsed', isOpen);
+            header.classList.toggle('collapsed', isOpen);
+            header.setAttribute('aria-expanded', String(!isOpen));
+        }
+
+        /* ═══════════════════════
+           NAV ITEM ACTIVE STATE
+        ═══════════════════════ */
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('click', function () {
+                document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+                this.classList.add('active');
+                if (isMobile()) closeSidebar();
+            });
+        });
+    </script>
+</body>
+
+</html>

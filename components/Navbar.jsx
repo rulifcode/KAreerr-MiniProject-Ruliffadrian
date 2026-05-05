@@ -1,12 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 const navItems = [
   { href: "#project", label: "Project" },
   { href: "#about", label: "About" },
   { href: "#process", label: "Tech" },
-  { href: "#contact", label: "Contact" }
+  { href: "#contact", label: "Contact" },
+  { href: "/web-dashboard/index.html", label: "Dashboard", isButton: true }
 ];
 
 export default function Navbar() {
@@ -56,9 +58,14 @@ export default function Navbar() {
 
         <div className={`nav-links${isOpen ? " open" : ""}`}>
           {navItems.map((item) => (
-            <a key={item.href} href={item.href} onClick={() => setIsOpen(false)}>
+            <Link
+              key={item.href}
+              href={item.href}
+              className={item.isButton ? "btn-dashboard" : ""}
+              onClick={() => setIsOpen(false)}
+            >
               {item.label}
-            </a>
+            </Link>
           ))}
         </div>
       </nav>
