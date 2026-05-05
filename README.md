@@ -1,51 +1,69 @@
-# Rulif Portfolio
+# Rulif Personal Portfolio
 
-Portfolio website untuk tugas KAreer Elevation Vol. 2. Project ini memakai konsep editorial monochrome yang terinspirasi dari layout poster film: portrait besar, typography tebal, garis tipis, dan kontras hitam-putih.
+Personal project portfolio untuk menampilkan identitas visual, project frontend, pengalaman QA, dan teknologi yang digunakan oleh Rulif Fadria Nirwansyah.
 
-## Live Website
+## Tech Stack
 
-- GitHub Pages: `https://rulifcode.github.io/KAreerr-MiniProject-Ruliffadrian/`
-- Repository: `https://github.com/rulifcode/KAreerr-MiniProject-Ruliffadrian`
+- Next.js App Router
+- React
+- JavaScript
+- CSS3 mobile-first
+- Static export untuk deployment
+- SEO metadata, Open Graph, Twitter Card, dan JSON-LD structured data
 
 ## Struktur Project
 
 ```text
 .
-├── README.md
-├── index.html
-├── style.css
+├── app/
+│   ├── globals.css
+│   ├── layout.jsx
+│   └── page.jsx
+├── components/
+│   ├── AboutSection.jsx
+│   ├── ContactSection.jsx
+│   ├── HeroSection.jsx
+│   ├── Navbar.jsx
+│   ├── ProjectSection.jsx
+│   ├── SocialIcon.jsx
+│   ├── TechIcon.jsx
+│   └── TechProcessSection.jsx
+├── data/
+│   ├── contact.js
+│   ├── projects.js
+│   └── techStack.js
+├── public/
+│   └── assets/
 ├── assets/
-│   ├── desktop-view.png
-│   └── mobile-view.png
-└── plan/
-    ├── 01-brainstorm.md
-    ├── 02-details.md
-    ├── 03-execution.md
-    └── 04-results.md
+├── next.config.mjs
+└── package.json
 ```
 
-## Tech Stack
+## Asset
 
-- HTML5 semantik
-- CSS3 mobile-first
-- GitHub Pages untuk deployment
-- SEO meta tags, Open Graph, Twitter Card, dan JSON-LD structured data
-
-## Mengganti Gambar
-
-Ganti file berikut di folder `assets` dengan gambar milikmu sendiri:
+Asset visual lama tetap dipertahankan di folder `assets/`, lalu disalin ke `public/assets/` agar bisa dipakai oleh Next.js.
 
 - `hero.jpg`
 - `photoprofile.jpeg`
+- `img_Rulif_logo.png`
 - `wave-btm.png`
-- `img_Rulif_logo.png` jika ingin memakai logo gambar
-
-Kamu bisa mengganti ke format lain, lalu update nama file di `index.html` atau `style.css`.
+- `wave-top.png`
+- `desktop-view.png`
+- `mobile-view.png`
 
 ## Cara Menjalankan Lokal
 
-Buka `index.html` langsung di browser, atau gunakan extension Live Server jika memakai VS Code.
+```bash
+npm install
+npm run dev
+```
 
-## Catatan Pembelajaran
+Untuk build static:
 
-Project ini tidak hanya mengejar hasil akhir website, tetapi juga proses: brainstorming, detail prompt RTCC-O, eksekusi bertahap, dan refleksi hasil akhir.
+```bash
+npm run build
+```
+
+## Catatan Refactor
+
+Konten halaman sudah dipisahkan menjadi komponen dan data. Section `Process` sekarang menjadi section konsep tech stack dengan ikon, bukan lagi dokumentasi tugas.

@@ -875,3 +875,110 @@ h2 {
     width: 100%;
   }
 }
+
+/* ── Tech Process Card (Tailwind override) ── */
+.tech-process-section {
+  width: 100%;
+  background: var(--paper);
+  padding: 5rem 1.5rem;
+}
+
+.tech-process-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+.tech-kicker {
+  max-width: 480px;
+}
+
+.tech-kicker h2 {
+  font-size: clamp(2.1rem, 8vw, 3.4rem);
+  line-height: 0.95;
+  margin-bottom: 1rem;
+  color: var(--ink);
+}
+
+.tech-kicker p {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tech-card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+.tech-card-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: var(--white);
+  border: 1px solid var(--line-dark);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+  cursor: default;
+}
+
+.tech-card-item:hover {
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.tech-card-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line-dark);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.tech-card-name {
+  font-size: 0.68rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  color: var(--ink);
+  margin: 0 0 0.3rem;
+}
+
+.tech-card-desc {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #4a4a4a;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (min-width: 560px) {
+  .tech-card-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 760px) {
+  .tech-process-inner {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .tech-kicker {
+    position: sticky;
+    top: 6rem;
+    max-width: 100%;
+  }
+}
