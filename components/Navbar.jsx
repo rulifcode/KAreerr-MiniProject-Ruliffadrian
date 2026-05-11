@@ -7,7 +7,7 @@ const navItems = [
   { href: "#project", label: "Project" },
   { href: "#about", label: "About" },
   { href: "#process", label: "Tech" },
-  { href: "#contact", label: "Contact" },// 👈 Tambahan link Product
+  { href: "#contact", label: "Contact" }, // 👈 Tambahan link Product
 ];
 
 export default function Navbar() {
